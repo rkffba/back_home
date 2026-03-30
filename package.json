@@ -1,0 +1,28 @@
+{
+  "name": "back_home",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/rkffba/back_home#readme",
+  "bugs": {
+    "url": "https://github.com/rkffba/back_home/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rkffba/back_home.git"
+  },
+  "license": "ISC",
+  "author": "junseo",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.14.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "node-cron": "^4.2.1",
+    "pg": "^8.20.0",
+    "socket.io": "^4.8.3"
+  }
+}
